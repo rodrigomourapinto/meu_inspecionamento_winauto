@@ -24,3 +24,6 @@ Aplicativo desktop assíncrono em **PySide6** para inspecionar e testar controle
   - Gera o **Script Python acumulado na ordem cronológica de execução** (pronto para copiar linha a linha ou completo) e permite limpar o histórico sem sair da janela principal.
 
 - **Controles gerais**: barra de filtro textual, **Recarregar (F5)**, **Expandir (+2)**, **Cancelar**, **Limpar Tela** e alternância de tema **Escuro / Claro** (`autowin/ui_theme.py`).
+
+
+[documentação pywinauto](https://pywinauto.readthedocs.io/en/latest/getting_started.html#attribute-resolution-magic)
