@@ -1,4 +1,8 @@
 # meu_winauto_inspect
+[![Pywinauto](https://img.shields.io/pypi/v/pywinauto?label=Pywinauto&color=blue)](https://pywinauto.readthedocs.io/en/latest/)
+[![PyPI Python Version](https://img.shields.io/pypi/pyversions/pywinauto)](https://www.python.org/downloads/)
+[![Python](https://img.shields.io/badge/python-3.15-blue)](#)
+
 Inspetor de janelas e controles Windows (pywinauto) em PySide6
 
 <img width="962" height="812" alt="image" src="https://github.com/user-attachments/assets/ee75c8d8-711f-42ff-a0bf-013516a96562" />
